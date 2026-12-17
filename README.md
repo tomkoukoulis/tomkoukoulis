@@ -1,10 +1,16 @@
 # Hey, I'm Tom 👋
 
-I'm a Senior Java Engineer drawn to hard, unusual problems — knowledge graphs, semantic data modelling, 4D ontologies. Most recently built a Cyber Threat Intelligence proof of concept, in a researach collaboration with a UK government department using Apache Jena, MagmaCore, and HQDM.
+I'm a Software Engineer with 10+ years behind me, drawn to hard, unusual problems — and these days that means AI research.
 
-Deeply interested in CS fundamentals — algorithms, data structures, graph theory etc.
+Right now I'm working through a Level 6 apprenticeship in AI and Machine Learning — neural networks, transformers, optimisation, loss functions, backpropagation. On the hands-on side I've been building AI agents and evaluation harnesses, digging into agent architectures, eval methodologies, sensors and LLM-as-judge.
 
-Also have an MA in Theatre. Make of that what you will.
+Before that, I built a Cyber Threat Intelligence knowledge graph proof of concept, in a research collaboration with a UK government department — modelling cybersecurity data through a 4D ontology and turning it into working code with Apache Jena, MagmaCore, and HQDM. A rare problem. A rare solution.
+
+Deeply interested in CS fundamentals — algorithms, data structures, graph theory, linear algebra, calculus. The closer you get to the frontier, the more they matter.
+
+I care about craft. No shortcuts. No over-engineering. Clear code is a kindness to other developers, future me included.
+
+Also have an MA in Theatre Performance from Goldsmiths. Make of that what you will.
 
 Find me on [LinkedIn](https://www.linkedin.com/in/tomkoukoulis/)
 
