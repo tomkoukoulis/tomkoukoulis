@@ -1,17 +1,17 @@
 # Hey, I'm Tom 👋
 
 Current Linkedin bio:
-Software Engineer with 10+ years of experience, drawn to complex, intellectually demanding problems. Moving into AI research, combining deep Computer Science foundations with hands-on exploration of Machine Learning and agentic systems.
+I'm a Software Engineer with 10+ years behind me, drawn to hard, unusual problems — and these days that means AI research.
 
-I'm undertaking a Level 6 apprenticeship in AI and Machine Learning, developing practical and theoretical understanding of neural networks, transformer architectures, optimisation, loss functions and backpropagation. I've built AI agents and evaluation harnesses, exploring agent architectures, evaluation methodologies, sensors and LLM-as-judge approaches.
+Right now I'm working through a Level 6 apprenticeship in AI and Machine Learning — neural networks, transformers, optimisation, loss functions, backpropagation. On the hands-on side I've been building AI agents and evaluation harnesses, digging into agent architectures, eval methodologies, sensors and LLM-as-judge.
 
-Previously, I collaborated with a UK government department's research lead to build a knowledge graph proof-of-concept for Cyber Threat Intelligence, modelling cybersecurity data through a complex 4D ontology and realising it in working code. A rare problem. A rare solution.
+Before that, I built a Cyber Threat Intelligence knowledge graph proof of concept, in a research collaboration with a UK government department — modelling cybersecurity data through a 4D ontology and turning it into working code with Apache Jena, MagmaCore, and HQDM. A rare problem. A rare solution.
 
-My foundations in computer science span algorithms, data structures, graph theory, linear algebra and calculus. I believe strong fundamentals matter, particularly when tackling problems at the frontier of technology.
+Deeply interested in CS fundamentals — algorithms, data structures, graph theory, linear algebra, calculus. The closer you get to the frontier, the more they matter.
 
-I'm equally committed to Software Craftsmanship. No shortcuts. No over-engineering. Clarity in code is a form of respect for other developers' time, including my own future self.
+I care about craft. No shortcuts. No over-engineering. Clear code is a kindness to other developers, future me included.
 
-I also hold an MA in Theatre Performance from Goldsmiths — an unconventional addition to an engineering career, but one that has shaped how I approach creativity, communication and complex ideas.
+Also have an MA in Theatre Performance from Goldsmiths. Make of that what you will.
 
 ---
 Old Linked In bio:
